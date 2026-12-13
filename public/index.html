@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f3ffd9" />
+  <meta name="description" content="KODAM mengubah edamame lokal menjadi camilan premium shelf-stable. Pilih Chocolate Edamame dan Crispy Edamame." />
+  <title>KODAM | Cara Next Level Nikmati Edamame</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="announcement-bar">
+    <span class="announcement-dot"></span>
+    Camilan edamame lokal, cara baru menikmati snack
+    <a href="#produk">Lihat produk <span aria-hidden="true">↗</span></a>
+  </div>
+
+  <header class="site-header">
+    <a class="brand-lockup" href="#beranda" aria-label="KODAM beranda">
+      <img src="/assets/kodam-logo.webp" alt="Logo KODAM" />
+      <span class="brand-wordmark">KODAM<small>EDAMAME SNACK</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Navigasi utama">
+      <a href="#beranda" class="nav-link active">Beranda</a>
+      <a href="#produk" class="nav-link">Produk</a>
+      <a href="#cerita" class="nav-link">Cerita KODAM</a>
+      <a href="#kontak" class="nav-link">Kontak</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button track-trigger" type="button" aria-label="Lacak pesanan" title="Lacak pesanan">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5M10.8 7.4v3.8l2.6 1.5"></path></svg>
+      </button>
+      <button class="cart-button" id="open-cart" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.1 10.1a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 1.9-1.4L22 8H6"></path><circle cx="9.5" cy="20" r="1.2"></circle><circle cx="18" cy="20" r="1.2"></circle></svg>
+        <span>Keranjang</span><b id="cart-count">0</b>
+      </button>
+      <button class="mobile-menu-button" id="mobile-menu-toggle" type="button" aria-label="Buka menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section" id="beranda">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-leaf">✦</span> LOCAL EDAMAME, NEXT LEVEL SNACK</div>
+        <h1>Cara next level<br /><em>nikmati edamame.</em></h1>
+        <p class="hero-description">Kenalan dengan edamame dalam bentuk camilan premium yang praktis. Dari bahan lokal, untuk momen ngemil yang lebih seru.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#produk">Belanja sekarang <span>↗</span></a>
+          <a class="text-link" href="#cerita">Kenali KODAM <span>→</span></a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-avatars" aria-hidden="true"><span>🌱</span><span>💚</span><span>✨</span></div>
+          <div><strong>Edamame lokal</strong><small>Diolah jadi snack premium</small></div>
+        </div>
+      </div>
+      <div class="hero-art-wrap">
+        <div class="hero-sticker sticker-top"><span>100%</span><small>Local supply chain</small></div>
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
+        <img class="hero-mascot" src="/assets/kodam-mascot.webp" alt="Maskot KODAM memegang papan bertuliskan KODAM" />
+        <div class="hero-caption"><span class="caption-spark">✳</span><div><strong>Snack time, level up!</strong><small>Since April 2025 · Semarang</small></div></div>
+      </div>
+      <div class="hero-bottom-note"><span>SCROLL TO EXPLORE</span><i></i></div>
+    </section>
+
+    <section class="benefit-strip" aria-label="Keunggulan KODAM">
+      <div class="benefit-item"><span class="benefit-icon">🌿</span><div><strong>Hilirisasi lokal</strong><small>Edamame Indonesia</small></div></div>
+      <div class="benefit-item"><span class="benefit-icon">✦</span><div><strong>Shelf-stable</strong><small>Lebih praktis disimpan</small></div></div>
+      <div class="benefit-item"><span class="benefit-icon">♡</span><div><strong>Teknologi proses</strong><small>Dehidrasi suhu rendah</small></div></div>
+      <div class="benefit-item"><span class="benefit-icon">⌁</span><div><strong>Vacuum sealed</strong><small>Menjaga kualitas produk</small></div></div>
+    </section>
+
+    <section class="products-section section-shell" id="produk">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">THE KODAM COLLECTION</div>
+          <h2>Temukan snack<br /><em>favoritmu.</em></h2>
+        </div>
+        <p>Simple to enjoy, exciting to share. Pilih camilan edamame yang pas untuk menemani harimu.</p>
+      </div>
+      <div class="product-toolbar">
+        <div class="product-count-label"><span class="count-dot"></span> KATALOG PRODUK KODAM</div>
+        <span class="price-note">Harga katalog mengikuti pitch deck KODAM</span>
+      </div>
+      <div class="product-grid" id="product-grid">
+        <div class="loading-card">Menyiapkan produk KODAM...</div>
+      </div>
+      <div class="product-footnote">*Informasi komposisi lengkap dan berat bersih produk dapat ditambahkan admin setelah data kemasan final tersedia.</div>
+    </section>
+
+    <section class="story-section" id="cerita">
+      <div class="story-image-panel">
+        <div class="story-image-glow"></div>
+        <img src="/assets/kodam-mascot.webp" alt="Maskot KODAM" />
+        <div class="story-image-tag"><span>01 /</span> EDAMAME REIMAGINED</div>
+      </div>
+      <div class="story-copy">
+        <div class="eyebrow">A LITTLE STORY ABOUT US</div>
+        <h2>Dari edamame lokal,<br /><em>jadi cerita baru.</em></h2>
+        <p>KODAM mengembangkan edamame mentah menjadi produk camilan premium shelf-stable. Kami ingin membuat edamame lebih praktis dinikmati, tanpa bergantung pada penyimpanan cold chain.</p>
+        <div class="story-points">
+          <div><span>01</span><p><strong>Bahan lokal</strong><small>Mendukung rantai pasok edamame lokal.</small></p></div>
+          <div><span>02</span><p><strong>Proses terarah</strong><small>Dehidrasi suhu rendah dan vacuum sealed.</small></p></div>
+          <div><span>03</span><p><strong>Snack praktis</strong><small>Inovasi camilan untuk aktivitas sehari-hari.</small></p></div>
+        </div>
+        <a class="text-link dark-link" href="https://instagram.com/kodam.idn" target="_blank" rel="noreferrer">Ikuti perjalanan KODAM <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="nutrition-section section-shell">
+      <div class="nutrition-copy">
+        <div class="eyebrow">GOOD TO KNOW</div>
+        <h2>Kenali nilai<br /><em>gizinya.</em></h2>
+        <p>Informasi nilai gizi Chocolate Edamame tersedia untuk varian Milk Chocolate dan White Chocolate. Data berikut mengacu pada hasil uji laboratorium yang ditampilkan dalam pitch deck.</p>
+        <div class="nutrition-tabs" role="tablist" aria-label="Pilih varian informasi gizi">
+          <button class="nutrition-tab active" data-nutrition="milk" type="button" role="tab" aria-selected="true">Milk Chocolate</button>
+          <button class="nutrition-tab" data-nutrition="white" type="button" role="tab" aria-selected="false">White Chocolate</button>
+        </div>
+      </div>
+      <div class="nutrition-card" id="nutrition-card">
+        <div class="nutrition-card-top"><span>INFORMASI NILAI GIZI</span><b id="nutrition-variant">MILK CHOCOLATE EDAMAME</b></div>
+        <div class="nutrition-serving"><span>Takaran saji</span><strong>17,5 gram</strong><span>Jumlah sajian per kemasan</span><strong>4</strong></div>
+        <div class="nutrition-energy"><span>Energi total</span><strong id="nutrition-energy">96 kkal</strong></div>
+        <div class="nutrition-rows">
+          <div><span>Lemak total</span><b id="nutrition-fat">5,9 g</b></div>
+          <div><span>Protein</span><b id="nutrition-protein">1,7 g</b></div>
+          <div><span>Karbohidrat total</span><b id="nutrition-carbs">9,4 g</b></div>
+          <div><span>Gula</span><b id="nutrition-sugar">7,1 g</b></div>
+          <div><span>Garam (Natrium)</span><b id="nutrition-sodium">7,9 mg</b></div>
+        </div>
+        <small class="nutrition-disclaimer">Persen AKG berdasarkan kebutuhan energi 2.150 kkal.</small>
+        <div class="nutrition-bottom-mark"><span>KODAM</span><span>EDAMAME SNACK</span></div>
+      </div>
+    </section>
+
+    <section class="cta-section" id="kontak">
+      <div class="cta-decoration">✳</div>
+      <div class="cta-copy">
+        <div class="eyebrow">LET'S CONNECT</div>
+        <h2>Siap naik level<br /><em>waktu ngemil?</em></h2>
+        <p>Temukan KODAM, tanya ketersediaan produk, atau ajak kami berkolaborasi.</p>
+        <a class="button button-dark" href="https://wa.me/6281910377766" target="_blank" rel="noreferrer">Chat KODAM via WhatsApp <span>↗</span></a>
+      </div>
+      <div class="social-card">
+        <a href="https://instagram.com/kodam.idn" target="_blank" rel="noreferrer"><span class="social-icon instagram">◎</span><span><small>INSTAGRAM</small><strong>@kodam.idn</strong></span><b>↗</b></a>
+        <a href="https://tiktok.com/@kodaminaja" target="_blank" rel="noreferrer"><span class="social-icon tiktok">♪</span><span><small>TIKTOK</small><strong>@kodaminaja</strong></span><b>↗</b></a>
+        <a href="https://shopee.co.id/" target="_blank" rel="noreferrer"><span class="social-icon shopee">S</span><span><small>MARKETPLACE</small><strong>KODAM Official</strong></span><b>↗</b></a>
+        <div class="social-location"><span>⌖</span><div><small>BASECAMP</small><strong>Kota Semarang, Jawa Tengah</strong></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#beranda"><img src="/assets/kodam-logo.webp" alt="" /><span>KODAM</span></a>
+    <p>Cara Next Level Nikmati Edamame.</p>
+    <div class="footer-meta"><span>© <span id="year"></span> KODAM. All rights reserved.</span><a href="/admin" target="_blank" rel="noreferrer">Admin</a></div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Keranjang belanja" aria-hidden="true">
+    <div class="drawer-header"><div><small>YOUR BAG</small><h3>Keranjang <span id="drawer-count">(0)</span></h3></div><button class="close-button" id="close-cart" type="button" aria-label="Tutup keranjang">×</button></div>
+    <div class="cart-items" id="cart-items"><div class="empty-cart"><span>🛍️</span><strong>Keranjangmu masih kosong</strong><small>Yuk, pilih snack favoritmu.</small><button class="button button-primary" id="continue-shopping" type="button">Lihat produk</button></div></div>
+    <div class="cart-summary" id="cart-summary" hidden>
+      <div class="summary-line"><span>Subtotal</span><strong id="cart-subtotal">Rp0</strong></div>
+      <small>Ongkir dihitung saat checkout.</small>
+      <button class="button button-primary full-button" id="go-checkout" type="button">Lanjut ke checkout <span>→</span></button>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="checkout-backdrop"></div>
+  <section class="checkout-modal" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title" aria-hidden="true">
+    <div class="modal-header"><div><small>SECURE CHECKOUT</small><h3 id="checkout-title">Selesaikan pesananmu</h3></div><button class="close-button" id="close-checkout" type="button" aria-label="Tutup checkout">×</button></div>
+    <form id="checkout-form" class="checkout-form">
+      <div class="checkout-grid">
+        <div class="checkout-main">
+          <div class="form-section-title"><span>01</span><div><strong>Informasi penerima</strong><small>Isi data untuk pengiriman pesanan.</small></div></div>
+          <div class="form-grid">
+            <label class="field full-field">Nama lengkap<input name="name" autocomplete="name" required maxlength="100" placeholder="Nama penerima" /></label>
+            <label class="field">Nomor WhatsApp<input name="phone" autocomplete="tel" required maxlength="30" placeholder="08xxxxxxxxxx" /></label>
+            <label class="field">Email (untuk lacak pesanan)<input name="email" type="email" autocomplete="email" required placeholder="nama@email.com" /></label>
+            <label class="field full-field">Alamat lengkap<textarea name="address" autocomplete="street-address" required rows="2" placeholder="Nama jalan, nomor rumah, RT/RW, kecamatan"></textarea></label>
+            <label class="field">Kota / Kabupaten<input name="city" required placeholder="Contoh: Semarang" /></label>
+            <label class="field">Provinsi<input name="province" placeholder="Jawa Tengah" /></label>
+            <label class="field">Kode pos<input name="postalCode" required inputmode="numeric" maxlength="5" pattern="[0-9]{5}" placeholder="5 digit kode pos" /></label>
+            <label class="field">Catatan (opsional)<input name="note" maxlength="250" placeholder="Patokan alamat, dll." /></label>
+          </div>
+          <div class="shipping-check-row"><div><strong>Pengiriman</strong><small>Pilih layanan kurir untuk tujuanmu.</small></div><button class="button button-outline button-small" type="button" id="check-shipping">Cek ongkir <span>↗</span></button></div>
+          <div class="shipping-options" id="shipping-options"><div class="shipping-placeholder">Masukkan kode pos, lalu tekan Cek ongkir.</div></div>
+          <div class="form-section-title payment-title"><span>02</span><div><strong>Metode pembayaran</strong><small>Pilih cara pembayaran pesanan.</small></div></div>
+          <div class="payment-options">
+            <label class="payment-option"><input type="radio" name="paymentMethod" value="cod" checked /><span class="payment-option-icon">⌂</span><span><strong>Cash on Delivery</strong><small>Bayar saat pesanan diterima. Perlu konfirmasi ketersediaan kurir.</small></span><i></i></label>
+            <label class="payment-option" id="midtrans-payment-option"><input type="radio" name="paymentMethod" value="midtrans" /><span class="payment-option-icon">▣</span><span><strong>Payment Gateway</strong><small>QRIS, virtual account, e-wallet, dan metode yang tersedia di Midtrans.</small></span><i></i></label>
+          </div>
+          <div class="checkout-note" id="checkout-note">COD akan dikonfirmasi admin jika ongkir atau layanan kurir belum tersedia secara otomatis.</div>
+        </div>
+        <aside class="checkout-summary-panel">
+          <div class="summary-panel-title">Ringkasan pesanan</div>
+          <div id="checkout-items" class="checkout-items"></div>
+          <div class="summary-panel-lines"><div><span>Subtotal</span><strong id="checkout-subtotal">Rp0</strong></div><div><span>Ongkir</span><strong id="checkout-shipping">Belum dihitung</strong></div></div>
+          <div class="summary-panel-total"><span>Total</span><strong id="checkout-total">Menunggu ongkir</strong></div>
+          <button class="button button-primary full-button" type="submit" id="place-order">Buat pesanan <span>→</span></button>
+          <p class="secure-note">🔒 Data pesanan diproses melalui server KODAM.</p>
+          <div class="checkout-error" id="checkout-error" role="alert"></div>
+        </aside>
+      </div>
+    </form>
+  </section>
+
+  <div class="modal-backdrop" id="info-backdrop"></div>
+  <section class="info-modal" id="info-modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <button class="close-button info-close" id="close-info" type="button" aria-label="Tutup">×</button>
+    <div id="info-modal-content"></div>
+  </section>
+
+  <div class="modal-backdrop" id="tracking-backdrop"></div>
+  <section class="tracking-modal" id="tracking-modal" role="dialog" aria-modal="true" aria-labelledby="tracking-title" aria-hidden="true">
+    <div class="modal-header"><div><small>ORDER STATUS</small><h3 id="tracking-title">Lacak pesanan</h3></div><button class="close-button" id="close-tracking" type="button" aria-label="Tutup">×</button></div>
+    <form id="tracking-form" class="tracking-form">
+      <label class="field">Nomor pesanan<input name="orderId" required placeholder="Contoh: KDM-20261210-ABC123" /></label>
+      <label class="field">Email saat checkout<input name="email" type="email" required placeholder="nama@email.com" /></label>
+      <button class="button button-primary full-button" type="submit">Cari pesanan <span>→</span></button>
+    </form>
+    <div id="tracking-result" class="tracking-result"></div>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

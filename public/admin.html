@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#284d2d" />
+  <title>Admin KODAM | Store Management</title>
+  <link rel="stylesheet" href="/admin.css" />
+  <script src="/admin.js" defer></script>
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="admin-sidebar">
+      <a href="/" class="admin-brand"><img src="/assets/kodam-logo.webp" alt="" /><span>KODAM<small>STORE ADMIN</small></span></a>
+      <div class="sidebar-label">WORKSPACE</div>
+      <a href="#overview" class="sidebar-link active">▦ <span>Overview</span></a>
+      <a href="#orders" class="sidebar-link">▤ <span>Pesanan</span></a>
+      <a href="#products" class="sidebar-link">◈ <span>Produk</span></a>
+      <div class="sidebar-bottom"><span class="sidebar-status"></span><span>Store dashboard</span><a href="/" target="_blank" rel="noreferrer">Lihat website ↗</a></div>
+    </aside>
+    <main class="admin-main">
+      <header class="admin-topbar"><div><small>KODAM COMMERCE</small><h1>Dashboard</h1></div><div class="topbar-right"><span class="admin-live"><i></i> Local server</span><button id="logout-button" class="logout-button" type="button" hidden>Keluar</button></div></header>
+      <section class="login-panel" id="login-panel">
+        <div class="login-illustration"><div class="login-orbit"></div><img src="/assets/kodam-mascot.webp" alt="Maskot KODAM" /></div>
+        <form id="login-form" class="login-card"><div class="eyebrow">WELCOME BACK</div><h2>Masuk ke<br /><em>KODAM Admin.</em></h2><p>Kelola produk, pesanan, pembayaran, dan pengiriman dari satu tempat.</p><label>Password admin<input type="password" name="password" required placeholder="Masukkan password admin" /></label><button class="admin-primary" type="submit">Masuk dashboard <span>→</span></button><div class="login-error" id="login-error"></div></form>
+      </section>
+      <div class="dashboard-content" id="dashboard-content" hidden>
+        <section class="overview-section" id="overview">
+          <div class="welcome-row"><div><div class="eyebrow">STORE OVERVIEW</div><h2>Halo, KODAM team <span>✳</span></h2><p>Ringkasan aktivitas toko dan operasional pesanan.</p></div><button class="refresh-button" id="refresh-dashboard" type="button">↻ Refresh data</button></div>
+          <div class="stats-grid">
+            <div class="stat-card"><span class="stat-icon lime">▤</span><small>Total pesanan</small><strong id="stat-orders">0</strong><span class="stat-foot">Semua pesanan masuk</span></div>
+            <div class="stat-card"><span class="stat-icon green">◷</span><small>Perlu diproses</small><strong id="stat-pending">0</strong><span class="stat-foot">Menunggu tindak lanjut</span></div>
+            <div class="stat-card"><span class="stat-icon orange">Rp</span><small>Nilai pesanan</small><strong id="stat-revenue">Rp0</strong><span class="stat-foot">Total order tercatat</span></div>
+            <div class="stat-card"><span class="stat-icon mint">◈</span><small>Produk aktif</small><strong id="stat-products">0</strong><span class="stat-foot">Siap ditampilkan</span></div>
+          </div>
+        </section>
+        <section class="admin-section" id="orders">
+          <div class="section-title-row"><div><div class="eyebrow">ORDER MANAGEMENT</div><h2>Pesanan terbaru</h2></div><span class="section-count" id="order-count">0 pesanan</span></div>
+          <div class="filter-row"><input id="order-search" type="search" placeholder="Cari nomor pesanan, nama, email..." /><select id="order-filter"><option value="all">Semua status</option><option value="waiting_shipping_confirmation">Menunggu ongkir</option><option value="waiting_payment">Menunggu pembayaran</option><option value="confirmed">Dikonfirmasi</option><option value="processing">Diproses</option><option value="shipped">Dikirim</option><option value="delivered">Selesai</option><option value="cancelled">Dibatalkan</option></select></div>
+          <div class="orders-list" id="orders-list"><div class="admin-empty">Memuat data pesanan...</div></div>
+        </section>
+        <section class="admin-section" id="products">
+          <div class="section-title-row"><div><div class="eyebrow">CATALOG MANAGEMENT</div><h2>Kelola produk</h2></div><span class="section-count">Harga dalam Rupiah</span></div>
+          <div class="products-admin-list" id="products-admin-list"><div class="admin-empty">Memuat produk...</div></div>
+        </section>
+        <footer class="admin-footer">KODAM Store Admin <span>Data disimpan pada server lokal project ini.</span></footer>
+      </div>
+    </main>
+  </div>
+  <div class="admin-toast" id="admin-toast"></div>
+</body>
+</html>

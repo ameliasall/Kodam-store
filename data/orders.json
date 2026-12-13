@@ -1,0 +1,60 @@
+[
+  {
+    "id": "KDM-20261210-43D693",
+    "createdAt": "2026-12-10T03:14:51.182Z",
+    "updatedAt": "2026-12-10T03:14:51.182Z",
+    "customer": {
+      "name": "AMELIA RAHAYU",
+      "email": "112202507309@mhs.dinus.ac.id",
+      "phone": "0811254154",
+      "address": "semarang",
+      "city": "semarang",
+      "province": "jawa tengah",
+      "postalCode": "50111",
+      "note": ""
+    },
+    "items": [
+      {
+        "productId": "chocolate-edamame",
+        "name": "Chocolate Edamame",
+        "variant": "Milk Chocolate",
+        "quantity": 1,
+        "unitPrice": 15000,
+        "lineTotal": 15000,
+        "weightGram": 100,
+        "weightIsEstimate": true
+      },
+      {
+        "productId": "crispy-edamame",
+        "name": "Crispy Edamame",
+        "variant": "",
+        "quantity": 1,
+        "unitPrice": 15000,
+        "lineTotal": 15000,
+        "weightGram": 100,
+        "weightIsEstimate": true
+      }
+    ],
+    "subtotal": 30000,
+    "shipping": {
+      "mode": "manual",
+      "manual": true,
+      "courierCompany": "manual",
+      "courierType": "manual",
+      "courierName": "Konfirmasi Admin KODAM",
+      "serviceName": "Ongkir dikonfirmasi setelah checkout",
+      "fee": null,
+      "duration": "Dikonfirmasi admin",
+      "codAvailable": true,
+      "waybillId": "",
+      "trackingId": "",
+      "trackingUrl": ""
+    },
+    "paymentMethod": "cod",
+    "paymentStatus": "cash_on_delivery",
+    "status": "waiting_shipping_confirmation",
+    "total": null,
+    "payment": null,
+    "adminNote": ""
+  }
+]

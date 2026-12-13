@@ -1,0 +1,71 @@
+[
+  {
+    "id": "chocolate-edamame",
+    "slug": "chocolate-edamame",
+    "name": "Chocolate Edamame",
+    "category": "Chocolate Series",
+    "description": "Edamame pilihan dengan balutan cokelat. Tersedia dalam varian Milk Chocolate dan White Chocolate.",
+    "details": "KODAM mengolah edamame lokal menjadi camilan premium yang praktis. Pilih varian cokelat sesuai selera. Informasi nilai gizi tersedia untuk kedua varian.",
+    "price": 15000,
+    "image": "/assets/product-chocolate.webp",
+    "status": "available",
+    "active": true,
+    "weightGram": 100,
+    "weightIsEstimate": true,
+    "variants": ["Milk Chocolate", "White Chocolate"],
+    "nutrition": {
+      "servingSize": "17,5 gram",
+      "servingsPerPack": 4,
+      "variants": {
+        "Milk Chocolate": {
+          "energyKcal": 96,
+          "fatG": 5.9,
+          "proteinG": 1.7,
+          "carbsG": 9.4,
+          "sugarG": 7.1,
+          "sodiumMg": 7.9
+        },
+        "White Chocolate": {
+          "energyKcal": 104,
+          "fatG": 6.7,
+          "proteinG": 1.6,
+          "carbsG": 9.5,
+          "sugarG": 6.9,
+          "sodiumMg": 6.3
+        }
+      }
+    }
+  },
+  {
+    "id": "crispy-edamame",
+    "slug": "crispy-edamame",
+    "name": "Crispy Edamame",
+    "category": "Crispy Series",
+    "description": "Edamame dalam bentuk camilan renyah untuk teman aktivitas sehari-hari.",
+    "details": "Salah satu inovasi KODAM yang mengubah edamame menjadi snack premium shelf-stable. Informasi komposisi rinci dan nilai gizi belum dicantumkan dalam pitch deck.",
+    "price": 15000,
+    "image": "/assets/product-crispy.webp",
+    "status": "available",
+    "active": true,
+    "weightGram": 100,
+    "weightIsEstimate": true,
+    "variants": [],
+    "nutrition": null
+  },
+  {
+    "id": "selai-edamame",
+    "slug": "selai-edamame",
+    "name": "Selai Edamame",
+    "category": "Coming Soon",
+    "description": "Inovasi selai berbahan edamame yang sedang disiapkan KODAM.",
+    "details": "Produk ini ditandai sebagai segera hadir dalam pitch deck. Pemesanan belum dibuka.",
+    "price": null,
+    "image": "/assets/product-spread.webp",
+    "status": "coming_soon",
+    "active": false,
+    "weightGram": 100,
+    "weightIsEstimate": true,
+    "variants": [],
+    "nutrition": null
+  }
+]
